@@ -2,7 +2,7 @@
 
 A 3D game where you walk the halls of Foxfire, seeing everything through your own eyes. Collect the coins floating in the halls for points, finish each level's mission, then take the stairs to the next level. After the six school levels you head outside to the Elite towers and the glass pyramid, where the principal's office is waiting at the very top...
 
-### ▶ [Play online](https://aroojs12-sketch.github.io/I-don-t-know/foxfire/)
+### ▶ [Play online](https://aroojs12-sketch.github.io/Foxfire/)
 
 Opens in your browser, on a computer, tablet or phone. Nothing to download.
 
